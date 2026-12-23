@@ -1,0 +1,37 @@
+[
+  {
+    "id": "chocolate-fudge-cake",
+    "name": "Chocolate Fudge Cake",
+    "category": "Cakes & Pastries",
+    "dietary": ["Veg"],
+    "price": 320
+  },
+  {
+    "id": "berry-cheesecake-slice",
+    "name": "Berry Cheesecake Slice",
+    "category": "Cakes & Pastries",
+    "dietary": ["Veg"],
+    "price": 340
+  },
+  {
+    "id": "raspberry-cupcake",
+    "name": "Raspberry Cupcake",
+    "category": "Cakes & Pastries",
+    "dietary": ["Veg"],
+    "price": 190
+  },
+  {
+    "id": "chocolate-eclair",
+    "name": "Chocolate Eclair",
+    "category": "Cakes & Pastries",
+    "dietary": ["Veg"],
+    "price": 210
+  },
+  {
+    "id": "lemon-tart",
+    "name": "Lemon Tart",
+    "category": "Cakes & Pastries",
+    "dietary": ["Veg"],
+    "price": 230
+  }
+]
